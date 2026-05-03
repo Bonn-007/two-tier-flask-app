@@ -11,3 +11,6 @@ spec:
   persistentVolumeReclaimPolicy: Retain
   hostPath:
     path: /home/ubuntu/two-tier-flask-app/mysqldata        #This is your host path where your data will be stored. Make sure to create mysqldata directory in mentioned path
+### name: 
+
+
